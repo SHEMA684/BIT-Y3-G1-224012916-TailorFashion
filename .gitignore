@@ -1,0 +1,3 @@
+/public/uploads/*
+!/public/uploads/.htaccess
+!/public/uploads/.gitkeep

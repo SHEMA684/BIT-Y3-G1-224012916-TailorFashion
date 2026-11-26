@@ -1,0 +1,5 @@
+# Uploaded files must never be executed as scripts
+RemoveHandler .php .phtml
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>
