@@ -22,3 +22,5 @@ Fill the **Actual** and **Result** columns while testing; add screenshots to `do
 | 17 | Happy | Changelog | Sign in and select "What's new" in the header | Studio update page loads and latest update is shown | | |
 | 18 | Failure | Changelog access | Open `index.php?r=changelog` while logged out | Redirect to login | | |
 | 19 | Happy | Rate service | On the dashboard, select 4 stars | Four stars highlight and the page confirms the selection is not saved | | |
+| 20 | Happy | Upload photo | Orders > Edit an order, choose a JPG under 2 MB, Save | Thumbnail shows in the Orders list. | | |
+| 21 | Failure | Reject fake image | Upload a .txt file renamed to .jpg | Error "must be a JPG, PNG or WebP image", nothing saved. | | |
